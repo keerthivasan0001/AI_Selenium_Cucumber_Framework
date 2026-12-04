@@ -1,0 +1,8 @@
+# REQ001 – Login Functionality
+1. The application should allow registered users to log in using a valid username and password.
+2. After successful login, the user should be redirected to the dashboard.
+3. If the username is invalid, the application should display an appropriate error message.
+4. If the password is invalid, the application should display an appropriate error message.
+5. Username and password fields are mandatory.
+6. The password characters should be masked.
+7. Users should not be able to log in with empty username and password fields.
